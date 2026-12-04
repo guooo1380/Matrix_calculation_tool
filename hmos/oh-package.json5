@@ -1,0 +1,8 @@
+{
+  "modelVersion": "5.0.0",
+  "name": "matrix_calculation_tool",
+  "version": "1.0.0",
+  "description": "矩阵计算工具 HarmonyOS 应用",
+  "dependencies": {},
+  "devDependencies": {}
+}

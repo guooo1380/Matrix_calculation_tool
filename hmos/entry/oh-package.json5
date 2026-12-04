@@ -1,0 +1,9 @@
+{
+  "name": "entry",
+  "version": "1.0.0",
+  "description": "矩阵计算工具入口模块",
+  "main": "",
+  "author": "",
+  "license": "",
+  "dependencies": {}
+}
